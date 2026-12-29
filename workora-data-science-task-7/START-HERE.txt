@@ -1,0 +1,101 @@
+WORKORA TASK KIT
+Data Science - Task 7 of 7: Data Science Project Report
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will turn one of your analyses (delivery times, forecasting or
+recommendations) into a five-slide deck that a manager with no coding
+background can act on: the question, the data, the main finding, your
+recommendation and the limits. Then you will tidy the project so others can
+rerun it, and record a short walkthrough or write a one-page summary.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-report-guide.pdf
+    Business questions that name a decision, five slides with one job each,
+    titles that state the finding, charts before and after, plain words for
+    managers, a project others can rerun, and common problems.
+- 2-slide-charts-starter.ipynb
+    A Python notebook that turns a default chart into a slide chart with a
+    title that states the finding, saves your slide charts as PNG files and
+    writes requirements.txt with your package versions.
+- 3-example-deck.pdf
+    An example five-slide deck for the delivery-time project (made-up data).
+    Use it to see the structure; build your own deck from your own project.
+- 4-slide-plan.docx
+    Plan your deck in words first: the question, one headline per slide, the
+    chart or lines behind it, what to leave out and the words to change.
+- 5-one-page-summary.docx
+    A one-page summary template for a manager: question, findings,
+    recommendation, how sure you are, next step. Use it if you do not record
+    a video.
+- project-template/
+    Copy these two files into your GitHub repository and fill them in.
+- ds_delivery_times_v1.csv
+    The data: 2,000 made-up food deliveries (order time, zone, distance,
+    weather, traffic, items, vehicle and the minutes each took). A few
+    weather and traffic cells are empty on purpose.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-report-guide.pdf, especially "Titles that state the finding", and
+    look at 3-example-deck.pdf.
+2.  Choose your project and write its business question in one sentence.
+3.  Plan the five slides in words with 4-slide-plan.docx.
+4.  Make your slide charts with 2-slide-charts-starter.ipynb in Colab, and
+    build the deck.
+5.  Tidy the repository: README, requirements.txt, the notebook and the
+    data.
+6.  Record a 3 to 5 minute walkthrough or fill in 5-one-page-summary.docx,
+    then share the links.
+
+WHAT TO HAND IN
+---------------
+- Your Google Slides or PDF link and your GitHub repository link, plus the
+  video link if you recorded one.
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] Each slide title states a finding, not just a topic.
+[ ] No slide has more than one chart.
+[ ] The repository can be rerun from its README alone.
+[ ] Every link opens in a private window without asking to sign in.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- Google Colab
+    https://colab.research.google.com/
+    Run Python notebooks in your browser for free. Upload the .ipynb file
+    (and the data file, if any).
+- Matplotlib: savefig
+    https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.savefig.html
+    Saving a chart as a PNG file, with dpi for sharpness on slides.
+- pip: requirements files
+    https://pip.pypa.io/en/stable/user_guide/#requirements-files
+    What a requirements file is and how pip install -r uses it.
+- GitHub Docs: about READMEs
+    https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes
+    Where GitHub shows your README and what it is for.
+- GitHub Docs: adding a file to a repository
+    https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository
+    Uploading your notebook, data, README and requirements file from the
+    browser.
+
+PLEASE NOTE
+-----------
+- The practice data in this kit is made up. It describes no real person or
+  business and is for learning only.
+- The example deck reports the made-up delivery data of Tasks 3 and 6.
+  Report your own project; do not copy its wording.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.

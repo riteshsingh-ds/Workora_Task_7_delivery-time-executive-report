@@ -1,0 +1,7 @@
+# The packages the notebook needs, one per line, with the versions you used.
+# Install them with:  pip install -r requirements.txt
+# Part 4 of the Task 7 starter notebook writes this file for you; these lines are only an example.
+pandas
+numpy
+scikit-learn
+matplotlib
